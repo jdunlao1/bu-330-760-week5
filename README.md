@@ -69,4 +69,4 @@ I learned how to design a reusable AI skill that separates reasoning from execut
 ---
 
 ## Demo Video
-PASTE YOUR VIDEO LINK HERE
+https://youtu.be/NRV68_j7m_I
